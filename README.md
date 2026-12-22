@@ -2,6 +2,8 @@
 
 Đang đọc sách mà quên nhân vật này là ai? **Bôi đen tên → bấm "Nhân vật"** để xem người đó là ai, làm gì. Tên viết tắt (như TSMC, EUV) cũng tra được. Chỉ hiện những gì đã xuất hiện **trước chỗ bạn đang đọc**, nên không bị lộ nội dung phía sau.
 
+**Cần dịch sách tiếng Anh sang tiếng Việt (kèm sẵn thông tin nhân vật)?** Dùng web dịch: [https://epub-translator-english2vietnamese.streamlit.app/](https://epub-translator-english2vietnamese.streamlit.app/) (mã nguồn: [Epub-translator](https://github.com/LongTrinhVN/Epub-translator)).
+
 > Trạng thái: chưa kiểm chứng đầy đủ trên máy Kindle thật. Nếu gặp lỗi, xem mục "Gặp sự cố" bên dưới.
 
 ## 1. Cài đặt
